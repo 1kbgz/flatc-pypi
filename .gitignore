@@ -1,0 +1,7 @@
+build
+dist
+flatc
+flatc/bin
+flatc/include
+flatc/lib
+flatc/lib64
